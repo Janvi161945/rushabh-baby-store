@@ -1,6 +1,6 @@
-# Rushabh Baby Store & Divyaraa — Website
+# Rushabh Baby Store — Website
 
-A simple, phone-first website for **Rushabh Baby Store** (kids' products) and **Divyaraa** (women's jewellery, handbags and accessories), Old Ausa Road, Latur.
+A simple, phone-first website for **Rushabh Baby Store** (kids' products, plus ladies' handbags and purses), Old Ausa Road, Latur.
 
 The site is in Hindi. Customers browse the categories and tap to enquire on **WhatsApp** or **call** the store.
 
@@ -10,7 +10,7 @@ It is plain HTML, CSS and JavaScript, with no build step and no dependencies.
 - Header with Instagram, Call and WhatsApp buttons
 - Store photo, a short introduction, and big WhatsApp / Call buttons
 - **Kids' categories** (8): baby wear, girls' wear, boys' wear, toys & soft toys, school bags, footwear, baby essentials, gifts & accessories
-- **Divyaraa categories** (6): jewellery, earrings, necklaces, handbags, purses & wallets, fashion accessories
+- **Ladies' bags** (3): handbags, sling purses, purses & wallets
 - Tapping any item name opens WhatsApp with a ready-made Hindi message for that item
 - Store photo gallery (swipe)
 - Address with a Google Maps link, phone number, store timings and Instagram
@@ -22,7 +22,7 @@ It is plain HTML, CSS and JavaScript, with no build step and no dependencies.
 | `index.html` | Page structure |
 | `css/style.css` | All styling |
 | `js/config.js` | Store details: name, address, phone, WhatsApp number, Maps link, Instagram, timings |
-| `js/data.js` | Kids' and Divyaraa categories, the items in each, and the photo gallery list |
+| `js/data.js` | Kids' and ladies' bag categories, the items in each, and the photo gallery list |
 | `js/app.js` | Builds the cards and the WhatsApp messages |
 | `assets/img/` | Real store photos |
 

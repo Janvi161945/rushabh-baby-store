@@ -29,7 +29,7 @@
     </article>`;
   };
   $("#kidsList").innerHTML = window.KIDS.map(c => card(c, C.store.name)).join("");
-  $("#womenList").innerHTML = window.WOMEN.map(c => card(c, C.women.name)).join("");
+  $("#womenList").innerHTML = window.WOMEN.map(c => card(c, C.store.name)).join("");
 
   // फोटो
   const strip = $("#photoStrip");
