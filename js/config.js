@@ -16,8 +16,8 @@ window.SITE = {
     phoneRaw: "918999297790",       // देश कोड + नंबर, सिर्फ अंक
     whatsappRaw: "918999297790",    // यही नंबर WhatsApp पर है
     mapsUrl: "",                     // Google Maps का "Share" लिंक यहाँ डालें
-    instagram: "https://www.instagram.com/rushabhbabystore/",
-    instagramHandle: "@rushabhbabystore",
+    instagram: "https://www.instagram.com/rushabhbabystore2/",
+    instagramHandle: "@rushabhbabystore2",
     hours: "",                       // जैसे "सोम – रवि: सुबह 10 से रात 9 बजे तक"
     email: ""
   },
