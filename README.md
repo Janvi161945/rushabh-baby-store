@@ -58,7 +58,3 @@ mapsUrl: "https://maps.app.goo.gl/...",   // Google Maps "Share" link
 2. Set Framework Preset to "Other", then click Deploy.
 
 Every push to `main` redeploys the site automatically.
-
-## Contact
-Rushabh Baby Store, Malang Complex, Old Ausa Road, Latur
-Phone / WhatsApp: +91 89992 97790 · Instagram: [@rushabhbabystore](https://www.instagram.com/rushabhbabystore/)
