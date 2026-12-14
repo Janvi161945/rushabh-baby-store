@@ -29,8 +29,4 @@ window.PHOTOS = [
   { src: "assets/img/woolen-caps.jpg",      cap: "ऊनी टोपियाँ" },
   { src: "assets/img/store-front.jpg",      cap: "हमारी दुकान" },
   { src: "assets/img/store-interior.jpg",   cap: "दुकान के अंदर — कपड़े" },
-  { src: "assets/img/teddy-bear.jpg",       cap: "टेडी बियर" },
-  { src: "assets/img/kids-clothes.jpg",     cap: "बच्चों के कपड़े" },
-  { src: "assets/img/fancy-caps.jpg",       cap: "फैंसी टोपियाँ" },
-  { src: "assets/img/baby-accessories.jpg", cap: "बेबी एक्सेसरीज़" }
 ];
