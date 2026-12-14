@@ -21,8 +21,14 @@ window.WOMEN = [
 
 // दुकान की फोटो (assets/img में)
 window.PHOTOS = [
+  { src: "assets/img/shop-front-new.jpg",   cap: "हमारी दुकान, ओल्ड औसा रोड" },
+  { src: "assets/img/shop-inside.jpg",      cap: "दुकान के अंदर" },
+  { src: "assets/img/toys-wall.jpg",        cap: "खिलौने" },
+  { src: "assets/img/crocs-chappal.jpg",    cap: "क्रॉक्स और चप्पल" },
+  { src: "assets/img/bottles-tiffin.jpg",   cap: "पानी की बोतल और टिफिन" },
+  { src: "assets/img/woolen-caps.jpg",      cap: "ऊनी टोपियाँ" },
   { src: "assets/img/store-front.jpg",      cap: "हमारी दुकान" },
-  { src: "assets/img/store-interior.jpg",   cap: "दुकान के अंदर" },
+  { src: "assets/img/store-interior.jpg",   cap: "दुकान के अंदर — कपड़े" },
   { src: "assets/img/teddy-bear.jpg",       cap: "टेडी बियर" },
   { src: "assets/img/kids-clothes.jpg",     cap: "बच्चों के कपड़े" },
   { src: "assets/img/fancy-caps.jpg",       cap: "फैंसी टोपियाँ" },
